@@ -1,3 +1,4 @@
-Welcome to the git-kindle wiki!
-
-[[my internal link|internal-ref]] 
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
